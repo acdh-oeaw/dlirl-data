@@ -1,0 +1,90 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?xml-model href="http://www.tei-c.org/release/xml/tei/custom/schema/relaxng/tei_all.rng" type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?>
+<?xml-model href="http://www.tei-c.org/release/xml/tei/custom/schema/relaxng/tei_all.rng" type="application/xml"
+	schematypens="http://purl.oclc.org/dsdl/schematron"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+   <teiHeader>
+      <fileDesc>
+         <titleStmt>
+            <title type="main">לקנין</title>
+            <title type="alternative">lqnyn</title>
+            <title type="sub">Dictionary of Loanwords in the Midrash Genesis Rabbah</title>
+            <author>
+               <forename full="yes">Susanne</forename>
+               <surname full="yes">Plietzsch</surname>
+            </author>
+            <author>
+               <forename full="yes">Christina</forename>
+               <surname full="yes">Katsikadeli</surname>
+            </author>
+            <author>
+               <forename full="yes">Vladislav</forename>
+               <surname full="yes">Slepoy</surname>
+            </author>
+            <author>
+               <forename full="yes">Thomas</forename>
+               <surname full="yes">Klampfl</surname>
+            </author>
+         </titleStmt>
+         <publicationStmt>
+            <p part="N">FWF P 30785</p>
+         </publicationStmt>
+         <sourceDesc default="false">
+            <p part="N">Digital Edition</p>
+         </sourceDesc>
+      </fileDesc>
+   </teiHeader>
+  <text>
+      <body>
+         <entry xml:id="laqnin-dlgenr"
+            xml:lang="en"
+            type="mainEntry"
+            prev="#"
+            next="#"
+            source="Genesis Rabbah">
+            <form type="lemma" opt="false">
+               <orth type="lemma" xml:lang="jpa" opt="false" select="true">לקנין</orth>
+               <orth type="transliteration" xml:lang="fjb" opt="false">lqnyn</orth>
+               <pron notation="rabbinic" opt="false">laqnin</pron>
+               <gramGrp opt="false">
+                  <gram type="pos" opt="false">noun</gram>
+                  <gram type="gen" opt="false">m.</gram>
+               </gramGrp>
+            </form>
+            <sense xml:id="lagnin-dlgenr-1">
+               <cit type="translation" xml:lang="en" subtype="sense">
+                  <quote>little flask</quote>
+               </cit>
+               <cit type="translationEquivalent" xml:lang="grc">
+                  <quote>λεκάνιον</quote>
+               </cit>
+               <cit type="example" xml:lang="jpa">
+                  <quote>[ואד יעלה מן הארץ וגו'] כל הנחלים הולכים אל הים והים איננו מלא (קהלת א ז), מעשה בר' יהושע שהיו מפרשים בים הגדול, נכנסה ספינתן למים שאינן מהלכין, אמר ר' אליעזר לר' יהושע לא באנו לכאן אלא לניסיון ומילאו משם מלא חבית מים, כיון שעלו לרומי אמר להם אדריינוס מימי אוקיינוס מה הן, אמרו לו מים בולעים מים, אמר להון וחזון לי מלא 
+                     <app>
+                        <lem>לקנין</lem>
+                        <rdg wit="#Ox1">לקטתה</rdg>
+                        <rdg wit="#Ox2">לקנותא\לגנותא</rdg>
+                        <rdg wit="#K V">לקינייאתא</rdg>
+                     </app> מים, והוו יהבין לגווה מים והיא בלעה להון.</quote>
+                  <bibl>
+                     <ref type="witness">13,9</ref>
+                     <ref type="witness">I 118: 5</ref>
+                  </bibl>
+                  <ref type="entry" xml:lang="jpa">אוקיינוס</ref>
+                  <cit type="translation" xml:lang="en">
+                     <quote>But there went up a mist from the earth etc. (Gen 2,6)]. All rivers run into the sea, yet the sea is not full (Koh 1,7). R. Eliʿezer and R. Yehosuaʿ where once travelling on the great sea, when their ship entered a non-flowing stretch of water. Said R.Eliʿezer to R.Yehoshuaʿ: “We have come here simply for a test.” Thereupon they filled a barrel of water from there. When they arrived in Rome, Hadrian asked them: “What is the nature of the water of the Ocean [i.e. the Mediterranean]?” “It is water that absorbs other water,” replied they. “Show [i.e. prove] it to me,” he demanded. [They filled] a flaskful of that and poured more [ordinary] water therein, and the former absorbed it. (Freedman / Simon I 103-104)</quote>
+                  </cit>
+                  <note>= <bibl type="ancient">Yalq Koh 967</bibl>  (<term xml:lang="jpa">לגינתא</term>); <bibl type="ancient">KohR 1,7 (3)</bibl> (<term xml:lang="jpa">לוקניתא</term>)</note>
+               </cit>
+            </sense>
+            <note>Cf. also <bibl type="modern">AC VI 58b</bibl>. Interpretation following MY. <bibl type="modern">Levy II 526a</bibl>; <bibl type="modern">Krauss, LW II 319a</bibl> consider the forms <term xml:lang="jpa">לקנין</term> <term xml:lang="fjb">lqnyn</term>, <term xml:lang="jpa">לקנותא</term> <term xml:lang="fjb">lqnwtʾ</term>, <term xml:lang="jpa">לקינייאתא</term> <term xml:lang="fjb">lqynyyʾtʾ</term>  (cf. <bibl type="ancient">KohR 1,3</bibl> <term xml:lang="jpa">לוקניתא</term> <term xml:lang="fjb">lwqnytʾ</term>) as pl. of <ref type="entry" xml:lang="jpa" target="laqna.html">לקנא</ref> <term xml:lang="fjb">lqnʾ</term>, <term xml:lang="jpa">לקונא</term> <term xml:lang="fjb">lqwnʾ</term> Gr. <term xml:lang="grc">λεκάνη</term> attested in <bibl type="ancient">bBer 62a</bibl>, <bibl type="ancient">bShab 12a</bibl> etc; <bibl type="modern">Jastrow II 719b</bibl> as pl. of <term xml:lang="jpa">לקיניתא</term> <term xml:lang="fjb">lqynytʾ</term>. The context in GenR enforces, however, MY’s view. Cf. <ref type="entry" xml:lang="jpa" target="laqna.html">לקנא</ref></note>
+            <ref type="bibliography">
+               <bibl>
+                  <title>MY I</title>
+                  <citedRange>118</citedRange>
+               </bibl>
+            </ref>
+         </entry>
+      </body>
+  </text>
+</TEI>

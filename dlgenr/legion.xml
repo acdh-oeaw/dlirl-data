@@ -1,0 +1,147 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?xml-model href="http://www.tei-c.org/release/xml/tei/custom/schema/relaxng/tei_all.rng" type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?>
+<?xml-model href="http://www.tei-c.org/release/xml/tei/custom/schema/relaxng/tei_all.rng" type="application/xml"
+	schematypens="http://purl.oclc.org/dsdl/schematron"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+   <teiHeader>
+      <fileDesc>
+         <titleStmt>
+            <title type="main">לגיון</title>
+            <title type="alternative">lgywn</title>
+            <title type="sub">Dictionary of Loanwords in the Midrash Genesis Rabbah</title>
+            <author>
+               <forename full="yes">Susanne</forename>
+               <surname full="yes">Plietzsch</surname>
+            </author>
+            <author>
+               <forename full="yes">Christina</forename>
+               <surname full="yes">Katsikadeli</surname>
+            </author>
+            <author>
+               <forename full="yes">Vladislav</forename>
+               <surname full="yes">Slepoy</surname>
+            </author>
+            <author>
+               <forename full="yes">Thomas</forename>
+               <surname full="yes">Klampfl</surname>
+            </author>
+         </titleStmt>
+         <publicationStmt>
+            <p part="N">FWF P 30785</p>
+         </publicationStmt>
+         <sourceDesc default="false">
+            <p part="N">Digital Edition</p>
+         </sourceDesc>
+      </fileDesc>
+   </teiHeader>
+  <text>
+      <body>
+         <entry xml:id="legion-dlgenr"
+            xml:lang="en"
+            type="mainEntry"
+            prev="#"
+            next="#"
+            source="Genesis Rabbah">
+            <form type="lemma" opt="false">
+               <orth type="lemma" xml:lang="jpa" opt="false" select="true">לגיון</orth>
+               <orth type="transliteration" xml:lang="fjb" opt="false">lgywn</orth>
+               <pron notation="rabbinic" opt="false">legion</pron>
+               <gramGrp opt="false">
+                  <gram type="pos" opt="false">noun</gram>
+                  <gram type="gen" opt="false">m.</gram>
+               </gramGrp>
+            </form>
+            <form type="inflected">
+               <orth type="inflected" xml:lang="jpa">לגיונות</orth>
+               <orth type="transliteration" xml:lang="fjb">lgywnwt</orth>
+               <pron notation="rabbinic">legionot</pron>
+               <gramGrp>
+                  <gram type="num">pl.</gram>
+               </gramGrp>
+            </form>
+            <sense xml:id="legion-dlgenr-1">
+               <cit type="translation" xml:lang="en" subtype="sense">
+                  <quote>legion, mass</quote>
+               </cit>
+               <cit type="translationEquivalent" xml:lang="grc">
+                  <quote>λεγεών</quote>
+               </cit>
+               <cit type="translationEquivalent" xml:lang="la">
+                  <quote>legio</quote>
+               </cit>
+               <cit type="example" xml:lang="jpa">
+                  <quote>ר' סימון בשם ר' יהושע בן לוי למלך שהיה לו לגיון קשה אמר המלך הואיל ולגיון זה קשה אל יכתב שמי עליו</quote>
+                  <bibl>
+                     <ref type="witness">4,6</ref>
+                     <ref type="witness">I 30: 15</ref>
+                  </bibl>
+                  <cit type="translation" xml:lang="en">
+                     <quote>R. Simon said in the name of R. Yehoshuaʿ b. Lewi: This is similar to the king who had a very stern legion, and said, ‘Since this legion is so stern, let it not bear my name.’ [Freedman / Simon I 32]</quote>
+                  </cit>
+                  <note>= Yalq 5 [3c: 31]</note>
+               </cit>
+               <cit type="example" xml:lang="jpa">
+                  <quote>שלח המלך לגיון קשה</quote>
+                  <bibl>
+                     <ref type="witness">5,6</ref>
+                     <ref type="witness">I 35: 12</ref>
+                  </bibl>
+                  <cit type="translation" xml:lang="en">
+                     <quote>The king sent a strong legion [Freedman / Simon I 37]</quote>
+                  </cit>
+               </cit>
+               <cit type="example" xml:lang="jpa">
+                  <quote>ארץ ושמים 
+                     <app>
+                        <lem>לליגיון</lem>
+                        <rdg wit="#Ox1 Ox2">ללגיון</rdg>
+                     </app> שהמליך את המלך תחילה, אמר המלך הואיל וליגיון זה המליכני תחילה הריני נותן לו פרוקופי שלא תזוז ממנו לעולם, כך אמר הקדוש ברוך הוא הואיל והארץ הזאת עשת ציביוני תחילה הריני נותן לה פרוקופי שלא תזוז ממנה לעולם הה"ד יסד ארץ על מכוניה בל תמוט וגו'.</quote>
+                  <bibl>
+                     <ref type="witness">12,16</ref>
+                     <ref type="witness">I 113: 4,5</ref>
+                  </bibl>
+                  <ref type="entry" xml:lang="jpa">פרוקופי</ref>
+                  <cit type="translation" xml:lang="en">
+                     <quote>Earth and heaven (Gen 2,4). This may be compared to a legion which was the first to proclaim the king. Said the king: ‘Since this legion was the first to proclaim me king, I will give it a preferment which shall never be taken from it.’ Even so said the Holy One, blessed be He: ‘Because the earth was the first to fulfil My desire, I will give her a preferment which shall never be taken from her.’ Hence it is written: Who didst establish the earth upon its foundations, that it should not be moved for ever and ever (Ps 54,5). (cf. Freedman / Simon I 99)</quote>
+                  </cit>
+                  <note>= <bibl type="ancient">Yalq 19 [6b: 41.42]</bibl> (<term xml:lang="jpa">ללגיון</term>, <term xml:lang="jpa">והלגיון</term>); <bibl type="ancient">Yalq Ps 862 [476b: 8.10]</bibl> (<term xml:lang="jpa">לגיון</term>); <bibl type="ancient">YalqM 104,22 [II 71a]</bibl> (<term xml:lang="jpa">ללדיון</term>, <term xml:lang="jpa">ולגיון</term>)</note>
+               </cit>
+               <cit type="example" xml:lang="jpa">
+                  <quote>אמר ר' אלעזר בר' שמעון נוח לו לאדם לגדל 
+                     <app>
+                        <lem>ליגיון</lem>
+                        <rdg wit="#K V Ox1">לגיון</rdg>
+                     </app> שלזיתים בגליל ולא לגדל תינוק בארץ ישראל</quote>
+                  <bibl>
+                     <ref type="witness">20,6</ref>
+                     <ref type="witness">I 190: 5</ref>
+                  </bibl>
+                  <cit type="translation" xml:lang="en">
+                     <quote>R. Shimʿon said: It is easier for a man to grow a mass of olives in Galilee than to rear one child in Ereṣ Israel. [cf. Freedman / Simon I 165]</quote>
+                  </cit>
+                  <note>= <bibl type="ancient">Yalq 31 [9d: 35]</bibl> (<term xml:lang="jpa">לגיון</term>)</note>
+               </cit>
+               <cit type="example" xml:lang="jpa">
+                  <quote>אמר ר' יצחק משל לשני לגיונות של מלך דיקומנייא ואגוסטיינא. בשעה שהמלך נמנה עם אילו נמצאי שלמים ובשעה שהמלך עוד נמנה עם אילו נמצאו שלמי'</quote>
+                  <bibl>
+                     <ref type="witness">94,9</ref>
+                     <ref type="witness">III 1181: 5</ref>
+                  </bibl>
+                  <ref type="entry" xml:lang="jpa">דיקומנייא</ref>
+                  <ref type="entry" xml:lang="jpa">אגוסטיינא</ref>
+                  <cit type="translation" xml:lang="en">
+                     <quote>R. Yiṣḥaq said: It may be compared to the two royal legions, the Decumani and the Augustiani. When the emperor is counted with the former they are complete, and when he is counted with the latter they are complete. (Freedman / Simon II 876)</quote>
+                  </cit>
+               </cit>
+            </sense>
+            <note>Cf. Syr. <term xml:lang="syc">ܠܓܝܘܢܐ</term> <term xml:lang="fjb">lgywnʾ</term> (<bibl type="modern">Sokoloff, DJPA 673a</bibl>).</note>
+            <ref type="bibliography">
+               <bibl>
+                  <title>Krauss, LW II</title>
+                  <citedRange>304b-305b</citedRange>
+               </bibl>
+            </ref>
+         </entry>
+      </body>
+  </text>
+</TEI>
